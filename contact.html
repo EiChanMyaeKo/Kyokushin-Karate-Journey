@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Contact - Kyokushin</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+	<link rel="stylesheet" type="text/css" href="css/mobile.css">
+	<script src="js/mobile.js" type="text/javascript"></script>
+</head>
+<body>
+	<div id="page">
+		<div id="header">
+			<div id="navigation">
+				<span id="mobile-navigation">&#9776;</span>
+				<a href="index.html" class="logo">KYOKUSHIN<small>&#26997;&#30495; &middot; My Journey</small></a>
+				<ul id="menu">
+					<li>
+						<a href="index.html">Home</a>
+					</li>
+					<li>
+						<a href="about.html">About</a>
+					</li>
+					<li>
+						<a href="journey.html">Journey</a>
+						<ul>
+							<li><a href="journeypost.html">Fighting Without Regret</a></li>
+						</ul>
+					</li>
+					<li>
+						<a href="reflections.html">Reflections</a>
+						<ul>
+							<li><a href="reflectionpost.html">More Than a Sport</a></li>
+						</ul>
+					</li>
+					<li class="selected">
+						<a href="contact.html">Contact</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<div id="body" class="contact">
+			<div>
+				<h1>Contact</h1>
+				<div class="pic-slot" id="pic-12">
+					<img src="images/karate10.jpg" alt="Group photo in front of red and white JKJO tournament backdrop">
+				</div>
+				<h2>DOJO</h2>
+				<p>Tokyo International University karate team, Kawagoe, Saitama, Japan.</p>
+				<h2>TRAINING</h2>
+				<p>Kyokushin karate, kata and kumite, lightweight division.</p>
+				<h4>SAY OSU</h4>
+				<form id="contact-form" onsubmit="return false;">
+					<input type="text" id="c-name" placeholder="Your name">
+					<input type="text" id="c-email" placeholder="Your email">
+					<textarea id="c-msg" cols="50" rows="7" placeholder="Your message"></textarea>
+					<input type="submit" value="Send" id="submit" onclick="document.getElementById('c-thanks').style.display='block';">
+					<p id="c-thanks" style="display:none;">Osu! Thank you for your message.</p>
+				</form>
+			</div>
+		</div>
+		<div id="footer">
+			<div>
+				<p>Student ID: 26224514 &nbsp;|&nbsp; Name: Ei Chan Myae Ko</p>
+				<p class="copy">&copy; 2026 My Kyokushin Karate Journey. Osu!</p>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
