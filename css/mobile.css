@@ -1,0 +1,23 @@
+/* Mobile styles - Kyokushin Karate Journey */
+@media only screen and (max-width: 700px) {
+	#header #navigation { flex-wrap:wrap; min-height:80px; padding:12px 14px; }
+	#header a.logo { font-size:26px; }
+	#header span#mobile-navigation { display:block; color:#fff; font-size:34px; cursor:pointer; border:2px solid var(--red); padding:0 10px; line-height:42px; }
+	#header ul#menu { display:none; flex-direction:column; gap:0; width:100%; margin-top:12px; background:var(--panel); border:1px solid var(--red); }
+	#header ul#menu.open { display:flex; }
+	#header ul#menu li { border-top:1px solid #333; padding:0 14px; }
+	#header ul#menu li:first-child { border-top:none; }
+	#header ul#menu li ul { display:block; position:static; border:none; padding:0 0 8px 14px; background:none; }
+	#body > div { padding:36px 14px 30px; }
+	#body div h1 { font-size:28px; line-height:32px; }
+	#body div h3 { font-size:20px; line-height:28px; }
+	#body div ul li { flex-direction:column; }
+	#body div ul li .pic-slot { flex:none; width:100%; }
+	#body.reflectionpost > div > .pic-slot { float:none; width:100%; margin:30px 0 0; }
+	#body.home div.header h1 { font-size:40px; line-height:46px; }
+	#body.home div.header h1 em { font-size:72px; }
+	#body.home div.header span { flex-direction:column; align-items:center; }
+	#body.home .tagline { font-size:17px; }
+	#spirit-form input { width:100%; max-width:280px; }
+	#footer div p { font-size:13px; }
+}
